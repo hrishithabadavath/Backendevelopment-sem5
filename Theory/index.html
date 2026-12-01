@@ -1,70 +1,220 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Backend Development Theory</title>
+    <title>Backend Development Theory | Hrishitha Badavath</title>
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
+            margin: 0;
             font-family: Arial, sans-serif;
             background: #f4f6f8;
-            margin: 0;
+            color: #24292f;
         }
 
         header {
             background: #24292f;
             color: white;
-            padding: 35px;
             text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        header p {
+            color: #d1d5db;
         }
 
         .container {
-            width: 85%;
-            margin: 30px auto;
-        }
-
-        .card {
-            background: white;
-            padding: 20px;
-            margin: 15px 0;
-            border-radius: 10px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            width: 90%;
+            max-width: 1000px;
+            margin: 35px auto;
         }
 
         .back {
             display: inline-block;
-            margin-top: 20px;
-            padding: 10px 18px;
+            margin-bottom: 25px;
+            color: #24292f;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .card {
+            background: white;
+            padding: 24px;
+            margin-bottom: 18px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card p {
+            color: #606770;
+            line-height: 1.6;
+        }
+
+        .button {
+            display: inline-block;
+            margin: 7px 8px 0 0;
+            padding: 10px 16px;
             background: #24292f;
             color: white;
-            border-radius: 6px;
             text-decoration: none;
+            border-radius: 7px;
+        }
+
+        .button:hover {
+            background: #444c56;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #777;
         }
     </style>
 </head>
 
 <body>
 
-<header>
-    <h1>Backend Development Theory</h1>
-    <p>Notes, concepts and theoretical work</p>
-</header>
+    <header>
+        <h1>Backend Development Theory</h1>
+        <p>Semester 5 | Theory Practicals and Concepts</p>
+    </header>
 
-<div class="container">
+    <main class="container">
 
-    <div class="card">
-        <h2>Backend Development</h2>
-        <p>
-            This section contains theory, notes, examples and
-            related backend development work.
-        </p>
-    </div>
+        <a href="../index.html" class="back">← Back to Home</a>
 
-    <a class="back" href="../index.html">← Back to Home</a>
+        <div class="card">
+            <h2>Backend Projects and Demonstrations</h2>
+            <p>Backend development demonstrations and project work.</p>
 
-</div>
+            <a class="button"
+               href="https://github.com/hrishithabadavath/Backendevelopment-sem5/blob/main/Theory/backend-project/README.md"
+               target="_blank" rel="noopener noreferrer">
+                Backend Project
+            </a>
+
+            <a class="button"
+               href="https://github.com/hrishithabadavath/Backendevelopment-sem5/blob/main/Theory/express-demo/README.md"
+               target="_blank" rel="noopener noreferrer">
+                Express Demo
+            </a>
+        </div>
+
+        <div class="card">
+            <h2>FastAPI - Student API</h2>
+            <p>Python backend application using FastAPI.</p>
+
+            <a class="button"
+               href="https://github.com/hrishithabadavath/Backendevelopment-sem5/blob/main/Theory/fastapi-student-api/README.md"
+               target="_blank" rel="noopener noreferrer">
+                View Documentation
+            </a>
+
+            <a class="button"
+               href="https://github.com/hrishithabadavath/Backendevelopment-sem5/blob/main/Theory/fastapi-student-api/main.py"
+               target="_blank" rel="noopener noreferrer">
+                View Source Code
+            </a>
+        </div>
+
+        <div class="card">
+            <h2>Express Session Management</h2>
+            <p>Session handling, cookies, login and logout implementation using Express.js.</p>
+
+            <a class="button"
+               href="https://github.com/hrishithabadavath/Backendevelopment-sem5/blob/main/Theory/express-session%20control/README.md"
+               target="_blank" rel="noopener noreferrer">
+                View Documentation
+            </a>
+
+            <a class="button"
+               href="https://github.com/hrishithabadavath/Backendevelopment-sem5/tree/main/Theory/express-session%20control"
+               target="_blank" rel="noopener noreferrer">
+                View Project Files
+            </a>
+        </div>
+
+        <div class="card">
+            <h2>Server-Side Rendering - Python</h2>
+            <p>Python-based server-side rendering practical.</p>
+
+            <a class="button"
+               href="https://github.com/hrishithabadavath/Backendevelopment-sem5/blob/main/Theory/ssr-python/README.md"
+               target="_blank" rel="noopener noreferrer">
+                View Documentation
+            </a>
+
+            <a class="button"
+               href="https://github.com/hrishithabadavath/Backendevelopment-sem5/blob/main/Theory/ssr-python/main.py"
+               target="_blank" rel="noopener noreferrer">
+                View Source Code
+            </a>
+        </div>
+
+        <h2>Unit 2 - Data Modeling and ORM</h2>
+
+        <div class="card">
+            <h2>Day 1 - SQLAlchemy ORM with SQLite</h2>
+            <p>
+                Student Management System demonstrating database models,
+                relationships and CRUD operations using SQLAlchemy ORM.
+            </p>
+
+            <a class="button"
+               href="https://github.com/hrishithabadavath/Backendevelopment-sem5/blob/main/Theory/Unit%202/Day_1%20(ORM)/README.md"
+               target="_blank" rel="noopener noreferrer">
+                View Documentation
+            </a>
+
+            <a class="button"
+               href="https://github.com/hrishithabadavath/Backendevelopment-sem5/blob/main/Theory/Unit%202/Day_1%20(ORM)/main.py"
+               target="_blank" rel="noopener noreferrer">
+                View Python Code
+            </a>
+
+            <a class="button"
+               href="https://github.com/hrishithabadavath/Backendevelopment-sem5/tree/main/Theory/Unit%202/Day_1%20(ORM)"
+               target="_blank" rel="noopener noreferrer">
+                View Project Files
+            </a>
+        </div>
+
+        <h2>Additional Theory Projects</h2>
+
+        <div class="card">
+            <h2>Express.js Demonstration</h2>
+            <p>Express.js application and related backend demonstrations.</p>
+
+            <a class="button"
+               href="https://github.com/hrishithabadavath/Backendevelopment-sem5/blob/main/Theory/express-demo/README.md"
+               target="_blank" rel="noopener noreferrer">
+                View Documentation
+            </a>
+        </div>
+
+        <a href="../backend-lab.html" class="back">Go to Backend Lab →</a>
+
+    </main>
+
+    <footer>
+        <p>Backend Development Theory | Hrishitha Badavath | UPES</p>
+    </footer>
 
 </body>
 </html>
