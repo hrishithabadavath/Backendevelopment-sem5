@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do App</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            color: #263238;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #263b80;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            margin-bottom: 25px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 15px;
+            border: 1px solid #ddd;
+            border-radius: 7px;
+            font-size: 15px;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        button, .action {
+            border: none;
+            padding: 9px 13px;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 13px;
+            display: inline-block;
+        }
+
+        .add-btn {
+            background: #344fa1;
+            color: white;
+            width: 100%;
+            padding: 12px;
+            font-size: 15px;
+        }
+
+        .task {
+            border: 1px solid #eee;
+            padding: 17px;
+            border-radius: 9px;
+            margin-bottom: 13px;
+        }
+
+        .task h3 {
+            margin: 0 0 8px;
+        }
+
+        .task p {
+            color: #666;
+            margin-bottom: 14px;
+        }
+
+        .completed h3 {
+            text-decoration: line-through;
+            color: #888;
+        }
+
+        .status {
+            font-size: 12px;
+            color: #27834b;
+            font-weight: bold;
+        }
+
+        .edit {
+            background: #e7edff;
+            color: #344fa1;
+        }
+
+        .complete {
+            background: #e1f5e7;
+            color: #247342;
+        }
+
+        .delete {
+            background: #ffe6e6;
+            color: #c0392b;
+        }
+
+        .empty {
+            text-align: center;
+            color: #888;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>My To-Do List</h1>
+        <p class="subtitle">Organise your tasks and stay productive!</p>
+
+        <div class="card">
+            <h2>Add a New Task</h2>
+
+            <form method="POST">
+                {% csrf_token %}
+
+                <input
+                    type="text"
+                    name="title"
+                    placeholder="Enter task title"
+                    required
+                >
+
+                <textarea
+                    name="description"
+                    placeholder="Enter task description (optional)"
+                ></textarea>
+
+                <button type="submit" class="add-btn">
+                    + Add Task
+                </button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>My Tasks ({{ tasks|length }})</h2>
+
+            {% for task in tasks %}
+                <div class="task {% if task.completed %}completed{% endif %}">
+                    <h3>{{ task.title }}</h3>
+
+                    <p>{{ task.description|default:"No description provided." }}</p>
+
+                    {% if task.completed %}
+                        <span class="status">Completed</span>
+                    {% else %}
+                        <span class="status" style="color:#d18b20;">Pending</span>
+                    {% endif %}
+
+                    <div style="margin-top:15px; display:flex; gap:8px; flex-wrap:wrap;">
+                        <a href="{% url 'update_task' task.id %}" class="action edit">
+                            Edit
+                        </a>
+
+                        <form method="POST" action="{% url 'toggle_task' task.id %}">
+                            {% csrf_token %}
+                            <button type="submit" class="complete">
+                                {% if task.completed %}Mark Pending{% else %}Complete{% endif %}
+                            </button>
+                        </form>
+
+                        <form method="POST" action="{% url 'delete_task' task.id %}">
+                            {% csrf_token %}
+                            <button type="submit" class="delete">
+                                Delete
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            {% empty %}
+                <div class="empty">
+                    No tasks yet. Add your first task above!
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</body>
+</html>
