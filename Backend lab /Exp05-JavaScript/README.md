@@ -1,255 +1,377 @@
-🧪 Experiment 5 — JavaScript Fundamentals
+# 🧪 Experiment 5 — JavaScript Fundamentals
 
-📌 Experiment Overview
+---
+
+## 📌 Experiment Overview
 
 This experiment demonstrates the fundamentals of JavaScript using arrays, objects, functions, string methods, and basic data manipulation operations.
 
 The output of the JavaScript program is displayed in the browser console.
 
-🎯 Objective
+---
+
+## 🎯 Objective
 
 The objective of this experiment is to understand and implement basic JavaScript concepts, including:
 
-Arrays
-Objects
-Functions
-String methods
-Array operations
-Object operations
-Console output
-💻 Technologies Used
+- Arrays
+- Objects
+- Functions
+- String methods
+- Array operations
+- Object operations
+- Console output
 
-HTML5
-JavaScript
-Browser Developer Console
-✨ Concepts Implemented
+---
 
-1. JavaScript Arrays
+## 💻 Technologies Used
+
+- HTML5
+- JavaScript
+- Browser Developer Console
+
+---
+
+## ✨ Concepts Implemented
+
+### 1. JavaScript Arrays
 
 An array of fruits is created:
 
+```javascript
 const fruits = ['Apple', 'Banana', 'Mango'];
-The push() method is used to add a new element:
+```
 
+The `push()` method is used to add a new element:
+
+```javascript
 fruits.push('Orange');
-Result:
+```
 
+**Result:**
+
+```text
 Apple, Banana, Mango, Orange
-2. JavaScript Objects
+```
+
+### 2. JavaScript Objects
 
 A student object is created containing multiple properties:
 
+```javascript
 const student = {
     name: 'John Doe',
     age: 20,
     course: 'Backend Development'
 };
+```
+
 Individual object properties are accessed using dot notation:
 
-student.name
-3. JavaScript Functions
+```javascript
+student.name;
+```
 
-A function named greet() is created:
+### 3. JavaScript Functions
 
+A function named `greet()` is created:
+
+```javascript
 function greet(name) {
     return `Hello, ${name}! Welcome to Backend Development Lab.`;
 }
+```
+
 The function accepts a name as an argument and returns a greeting message.
 
-Example:
+**Example:**
 
+```javascript
 greet('Student');
-Output:
+```
 
+**Output:**
+
+```text
 Hello, Student! Welcome to Backend Development Lab.
-🔤 String Methods
+```
+
+---
+
+### 🔤 String Methods
 
 The experiment demonstrates commonly used JavaScript string methods.
 
-Original string:
+**Original string:**
 
+```javascript
 const str = "Backend Development";
-toUpperCase()
+```
+
+**1. toUpperCase()**
 
 Converts the complete string to uppercase.
 
+```javascript
 str.toUpperCase();
-Output:
+```
 
+**Output:**
+
+```text
 BACKEND DEVELOPMENT
-toLowerCase()
+```
+
+**2. toLowerCase()**
 
 Converts the complete string to lowercase.
 
+```javascript
 str.toLowerCase();
-Output:
+```
 
+**Output:**
+
+```text
 backend development
-split()
+```
+
+**3. split()**
 
 Splits a string into an array using the specified delimiter.
 
+```javascript
 const words = str.split(" ");
-Output:
+```
 
+**Output:**
+
+```javascript
 ["Backend", "Development"]
-📦 Array Operations
+```
+
+---
+
+### 📦 Array Operations
 
 The experiment also demonstrates basic operations on an array.
 
-Initial array:
+**Initial array:**
 
+```javascript
 let items = ['Node', 'Express'];
-➕ Add
+```
 
-The push() method adds an element to the end of the array.
+**➕ Add**
 
+The `push()` method adds an element to the end of the array.
+
+```javascript
 items.push('MongoDB');
-Result:
+```
 
+**Result:**
+
+```javascript
 ['Node', 'Express', 'MongoDB']
-👀 Read
+```
+
+**👀 Read**
 
 An array element is accessed using its index:
 
+```javascript
 items[0];
-Output:
+```
 
+**Output:**
+
+```text
 Node
-✏️ Update
+```
+
+**✏️ Update**
 
 An existing array element is changed using its index:
 
+```javascript
 items[0] = 'Node.js';
-Updated array:
+```
 
+**Updated array:**
+
+```javascript
 ['Node.js', 'Express', 'MongoDB']
-👤 Object Operations
+```
+
+---
+
+### 👤 Object Operations
 
 The experiment demonstrates basic operations on JavaScript objects.
 
-Initial object:
+**Initial object:**
 
+```javascript
 let user = {
     name: "John",
     role: "Dev"
 };
-➕ Add
+```
+
+**➕ Add**
 
 A new property is added:
 
+```javascript
 user.age = 25;
-The object becomes:
+```
 
-{
-    name: "John",
-    role: "Dev",
-    age: 25
-}
-👀 Read
+**The object becomes:**
+
+```javascript
+{ name: "John", role: "Dev", age: 25 }
+```
+
+**👀 Read**
 
 An object property is accessed using dot notation:
 
+```javascript
 user.name;
-Output:
+```
 
+**Output:**
+
+```text
 John
-✏️ Update
+```
+
+**✏️ Update**
 
 An existing object property is modified:
 
+```javascript
 user.role = "Senior Dev";
-The updated object becomes:
+```
 
-{
-    name: "John",
-    role: "Senior Dev",
-    age: 25
-}
-🖥️ Console Output
+**The updated object becomes:**
+
+```javascript
+{ name: "John", role: "Senior Dev", age: 25 }
+```
+
+---
+
+## 🖥️ Console Output
 
 The experiment uses:
 
+```javascript
 console.log();
+```
+
 to display the results of different JavaScript operations.
 
-To view the output:
+**To view the output:**
 
-Open the webpage in a browser.
-Press F12 or Ctrl + Shift + I.
-Select the Console tab.
-Observe the JavaScript output.
-📂 Project Structure
+1. Open the webpage in a browser.
+2. Press F12 or Ctrl + Shift + I.
+3. Select the Console tab.
+4. Observe the JavaScript output.
 
+---
+
+## 📂 Project Structure
+
+```text
 Experiment_5/
 │
 ├── index.html
 ├── script.js
 └── README.md
-▶️ How to Run
+```
 
-Step 1
+---
 
-Open the Experiment_5 folder in VS Code.
+## ▶️ How to Run
 
-Step 2
+**Step 1:** Open the `Experiment_5` folder in VS Code.
 
-Open:
+**Step 2:** Open:
 
+```text
 index.html
+```
+
 using a browser or Live Server.
 
-Step 3
+**Step 3:** Open Browser Developer Tools:
 
-Open Browser Developer Tools:
-
+```text
 F12
-Step 4
+```
 
-Go to:
+**Step 4:** Go to:
 
+```text
 Console
+```
+
 The output of all JavaScript operations will be displayed there.
 
-🌐 Live Demo
+---
+
+## 🌐 Live Demo
 
 This experiment uses frontend HTML and JavaScript, so it can run directly through GitHub Pages.
 
-🚀 Open Live Experiment
+### 🚀 Open Live Experiment
 
 Open the browser developer console after opening the live experiment to view the JavaScript results.
-📚 Concepts Demonstrated
 
-JavaScript variables
-Arrays
-Array indexing
-push()
-Objects
-Object properties
-Dot notation
-Functions
-Function parameters
-Return values
-Template literals
-String methods
-toUpperCase()
-toLowerCase()
-split()
-Add operations
-Read operations
-Update operations
-console.log()
-🧭 Navigation
+---
+
+## 📚 Concepts Demonstrated
+
+- JavaScript variables
+- Arrays
+- Array indexing
+- `push()`
+- Objects
+- Object properties
+- Dot notation
+- Functions
+- Function parameters
+- Return values
+- Template literals
+- String methods
+- `toUpperCase()`
+- `toLowerCase()`
+- `split()`
+- Add operations
+- Read operations
+- Update operations
+- `console.log()`
+
+---
+
+## 🧭 Navigation
 
 ⬅️ Back to Lab Experiments
 
 🏠 Back to Main Repository
 
-👩‍💻 Submitted By
+---
 
-Hrishitha badavath
-SAP ID: 590015596
-Course: Backend Development
-University: UPES
+## 👩‍💻 Submitted By
 
-Experiment 5: Demonstration of JavaScript fundamentals using arrays, objects, functions, string methods, and basic data manipulation.
+**Hrishitha Badavath**
+
+- **SAP ID:** 590015596
+- **Course:** Backend Development
+- **University:** UPES
+
+---
+
+**Experiment 5:** Demonstration of JavaScript fundamentals using arrays, objects, functions, string methods, and basic data manipulation.
